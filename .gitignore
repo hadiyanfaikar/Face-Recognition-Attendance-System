@@ -1,0 +1,24 @@
+# Python & Virtual Environment
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+backend/.env
+
+# AI Model Weights (downloaded automatically on first run)
+models/models/
+models/*.zip
+*.onnx
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
